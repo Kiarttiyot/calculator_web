@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 400px;
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+
+    background-color: black;
+}
+.screen{
+    height: 100px;
+    display: flex;
+    justify-content: right;
+    color: white;
+    height: 200px;
+    font-size: 100px;
+    margin-top: 10px;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.item {
+    height: 100px;
+    border-radius: 100% ;
+    font-size: 30px;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    color: white;
+    background-color: rgb(36, 35, 35);
+
+}
+
+.clear, .equals{
+    grid-column: span 2;
+    width: 100%;
+    border-radius: 100px;
+
+}
+
+.clear,.delete{
+    color: coral;
+}
+
+.operations, .equals{
+    color: rgb(10, 129, 10);
+}
+
+.item:hover{
+    background-color: azure;
+    color: black;
+}
+
+.item:active{
+    background-color: rgb(155, 194, 228);
+}
